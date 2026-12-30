@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Temporary audio
+*.mp3
+*.wav
+backend/audio_uploads/
+backend/audio_outputs/
+
+# Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo

@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #193046;
+  background: #f4f8fb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-shell {
+  background-image:
+    radial-gradient(circle at 13% 2%, rgba(111, 211, 204, 0.18), transparent 30%),
+    radial-gradient(circle at 90% 10%, rgba(122, 166, 224, 0.12), transparent 27%);
+}
+
+select {
+  appearance: none;
+}

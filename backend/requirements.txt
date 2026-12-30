@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+celery
+redis
+sqlalchemy
+psycopg2-binary
+groq
+gnani-vachana>=0.13.1
+edge-tts
+python-multipart
+requests
